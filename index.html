@@ -19,6 +19,8 @@ body>header{background:#302019 linear-gradient(90deg,#21140fed 0%,#21140faa 48%,
 .work-analysis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.7rem;margin:1.2rem 0}.work-analysis>div{padding:.8rem .95rem;background:#fffdf8;border:1px solid #ded2c2;border-top:3px solid #a36b29;border-radius:8px}.work-analysis dt{font-weight:750;color:#693921;margin-bottom:.3rem}.work-analysis dd{margin:0}
 
 .word-quiz h3{margin-top:0;font-size:1.45rem}.word-question+.word-question{margin-top:1rem;padding-top:1rem;border-top:1px solid #ded2c2}.word-question label{display:block;font-weight:650;margin-bottom:.35rem}.word-input{display:flex;flex-wrap:wrap;gap:.45rem}.word-input input{font:inherit;flex:1 1 11rem;min-width:0;padding:.6rem .7rem;border:1px solid #bca995;border-radius:8px;color:inherit;background:white}.word-input button{margin:0}.word-question .feedback{margin:.45rem 0 0}
+
+.plot-quiz h3{margin-top:0;font-size:1.45rem}.plot-quiz label{font-weight:650}.plot-quiz textarea{display:block;width:100%;resize:vertical;font:inherit;color:inherit;background:white;border:1px solid #bca995;border-radius:8px;padding:.65rem .75rem}.plot-quiz .answer{margin-top:.8rem}.plot-feedback:not(:empty){margin-top:.8rem}.plot-feedback ul{padding-inline-start:1.25rem}.plot-feedback li+li{margin-top:.3rem}
 </style>
 <header><div class="intro">
 <p class="subject">Svenska · Litteraturhistoria</p>
@@ -77,7 +79,17 @@ body>header{background:#302019 linear-gradient(90deg,#21140fed 0%,#21140faa 48%,
 <p data-part="feedback" class="feedback" role="status"></p>
 <button class="next" data-part="next" hidden>Nästa fråga</button>
 <noscript>Aktivera JavaScript för att göra quizet.</noscript>
-</section><section class="quiz word-quiz" data-word-quiz="hamlet" aria-labelledby="hamlet-skriv-title"><h3 id="hamlet-skriv-title">Svara med ett ord</h3><p>Skriv svaret och välj Rätta. Små stavfel godkänns.</p><form class="word-question"><label for="hamlet-skriv-1">Vad heter Hamlets farbror som blir kung?</label><div class="word-input"><input id="hamlet-skriv-1" name="answer" type="text" required maxlength="40" autocomplete="off" spellcheck="false" aria-describedby="hamlet-skriv-1-feedback"><button class="next" type="submit">Rätta</button></div><p id="hamlet-skriv-1-feedback" class="feedback" role="status"></p></form><form class="word-question"><label for="hamlet-skriv-2">I vilket land är Hamlet prins?</label><div class="word-input"><input id="hamlet-skriv-2" name="answer" type="text" required maxlength="40" autocomplete="off" spellcheck="false" aria-describedby="hamlet-skriv-2-feedback"><button class="next" type="submit">Rätta</button></div><p id="hamlet-skriv-2-feedback" class="feedback" role="status"></p></form><form class="word-question"><label for="hamlet-skriv-3">Vad heter Hamlets mamma?</label><div class="word-input"><input id="hamlet-skriv-3" name="answer" type="text" required maxlength="40" autocomplete="off" spellcheck="false" aria-describedby="hamlet-skriv-3-feedback"><button class="next" type="submit">Rätta</button></div><p id="hamlet-skriv-3-feedback" class="feedback" role="status"></p></form></section></div></details><details class="study-panel" id="romeo-julia"><summary><span>Romeo och Julia</span><span class="quiz-thumbs" data-thumbs="romeo-julia"></span></summary><div class="panel-body"><p class="topic-subtitle">En kärlekstragedi i Verona</p><p>Romeo och Julia tillhör två släkter som ligger i fejd. Romeo är en Montague och Julia en Capulet. De blir förälskade när de möts på en fest och gifter sig i hemlighet. Efter ett bråk dödar Romeo Julias kusin Tybalt och blir förvisad från Verona.</p><p>När Julia pressas att gifta sig med Paris tar hon en dryck som får henne att verka död. Planen är att Romeo ska få veta sanningen och möta henne när hon vaknar. Meddelandet når honom aldrig.</p><p>Romeo tror att Julia är död och tar sitt liv. När Julia vaknar och ser Romeo död tar även hon sitt liv. Deras död får släkterna att avsluta fejden. Pjäsen visar hur en konflikt som de unga har ärvt får följder för deras egna liv.</p><section aria-labelledby="balkongscenen"><h3 id="balkongscenen">Balkongscenen · akt 2, scen 2</h3>
+</section><section class="quiz word-quiz" data-word-quiz="hamlet" aria-labelledby="hamlet-skriv-title"><h3 id="hamlet-skriv-title">Svara med ett ord</h3><p>Skriv svaret och välj Rätta. Små stavfel godkänns.</p><form class="word-question"><label for="hamlet-skriv-1">Vad heter Hamlets farbror som blir kung?</label><div class="word-input"><input id="hamlet-skriv-1" name="answer" type="text" required maxlength="40" autocomplete="off" spellcheck="false" aria-describedby="hamlet-skriv-1-feedback"><button class="next" type="submit">Rätta</button></div><p id="hamlet-skriv-1-feedback" class="feedback" role="status"></p></form><form class="word-question"><label for="hamlet-skriv-2">I vilket land är Hamlet prins?</label><div class="word-input"><input id="hamlet-skriv-2" name="answer" type="text" required maxlength="40" autocomplete="off" spellcheck="false" aria-describedby="hamlet-skriv-2-feedback"><button class="next" type="submit">Rätta</button></div><p id="hamlet-skriv-2-feedback" class="feedback" role="status"></p></form><form class="word-question"><label for="hamlet-skriv-3">Vad heter Hamlets mamma?</label><div class="word-input"><input id="hamlet-skriv-3" name="answer" type="text" required maxlength="40" autocomplete="off" spellcheck="false" aria-describedby="hamlet-skriv-3-feedback"><button class="next" type="submit">Rätta</button></div><p id="hamlet-skriv-3-feedback" class="feedback" role="status"></p></form></section><section class="quiz plot-quiz" data-plot-quiz="hamlet" aria-labelledby="hamlet-plot-title">
+<h3 id="hamlet-plot-title">Beskriv handlingen</h3>
+<form>
+<label for="hamlet-plot-answer">Beskriv kortfattat handlingen i <em>Hamlet</em> med egna ord.</label>
+<p id="hamlet-plot-guide">Skriv 2–4 meningar. Ta med hur berättelsen börjar, vad som händer sedan och hur den slutar eller ge ett exempel på en viktig händelse.</p>
+<textarea id="hamlet-plot-answer" name="summary" rows="5" maxlength="1500" required aria-describedby="hamlet-plot-guide hamlet-plot-feedback"></textarea>
+<button class="next" type="submit">Rätta mitt svar</button>
+<div class="plot-feedback" id="hamlet-plot-feedback" role="status"></div>
+</form>
+<details class="answer"><summary>Visa exempelsvar</summary><p>Hamlets far har blivit mördad. En vålnad säger att farbrodern Claudius är mördaren och ber Hamlet att hämnas. Hamlet försöker ta reda på om vålnaden talar sanning. Hämnden slutar med att både Hamlet och Claudius dör.</p></details>
+</section></div></details><details class="study-panel" id="romeo-julia"><summary><span>Romeo och Julia</span><span class="quiz-thumbs" data-thumbs="romeo-julia"></span></summary><div class="panel-body"><p class="topic-subtitle">En kärlekstragedi i Verona</p><p>Romeo och Julia tillhör två släkter som ligger i fejd. Romeo är en Montague och Julia en Capulet. De blir förälskade när de möts på en fest och gifter sig i hemlighet. Efter ett bråk dödar Romeo Julias kusin Tybalt och blir förvisad från Verona.</p><p>När Julia pressas att gifta sig med Paris tar hon en dryck som får henne att verka död. Planen är att Romeo ska få veta sanningen och möta henne när hon vaknar. Meddelandet når honom aldrig.</p><p>Romeo tror att Julia är död och tar sitt liv. När Julia vaknar och ser Romeo död tar även hon sitt liv. Deras död får släkterna att avsluta fejden. Pjäsen visar hur en konflikt som de unga har ärvt får följder för deras egna liv.</p><section aria-labelledby="balkongscenen"><h3 id="balkongscenen">Balkongscenen · akt 2, scen 2</h3>
 <p>Efter festen stannar Romeo kvar i familjen Capulets trädgård. Julia visar sig ovanför honom, ofta på en balkong i uppsättningar. Hon talar om Romeo utan att veta att han lyssnar. När hon undrar varför han är Romeo, menar hon <em>varför han måste vara en Montague</em>. Hon frågar alltså varför han tillhör släkten som hennes familj ligger i fejd med. Med bilden av en ros som skulle dofta lika gott med ett annat namn uttrycker hon att ett namn inte förändrar vem någon är.</p>
 <p>Romeo ger sig till känna och de berättar vad de känner för varandra. Julia oroar sig för att han ska upptäckas och tycker att allt går fort. Hon ber ändå Romeo att nästa dag meddela när och var de kan gifta sig, om han menar allvar. Scenen visar hur deras kärlek krockar med släktfejden och förbereder det hemliga bröllopet.</p>
 <p><a href="https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/read/2/2/">Läs balkongscenen på engelska hos Folger Shakespeare Library</a></p>
@@ -91,7 +103,17 @@ body>header{background:#302019 linear-gradient(90deg,#21140fed 0%,#21140faa 48%,
 <p data-part="feedback" class="feedback" role="status"></p>
 <button class="next" data-part="next" hidden>Nästa fråga</button>
 <noscript>Aktivera JavaScript för att göra quizet.</noscript>
-</section><section class="quiz word-quiz" data-word-quiz="romeo-julia" aria-labelledby="romeo-julia-skriv-title"><h3 id="romeo-julia-skriv-title">Svara med ett ord</h3><p>Skriv svaret och välj Rätta. Små stavfel godkänns.</p><form class="word-question"><label for="romeo-julia-skriv-1">Vilken släkt tillhör Julia?</label><div class="word-input"><input id="romeo-julia-skriv-1" name="answer" type="text" required maxlength="40" autocomplete="off" spellcheck="false" aria-describedby="romeo-julia-skriv-1-feedback"><button class="next" type="submit">Rätta</button></div><p id="romeo-julia-skriv-1-feedback" class="feedback" role="status"></p></form><form class="word-question"><label for="romeo-julia-skriv-2">Vilken släkt tillhör Romeo?</label><div class="word-input"><input id="romeo-julia-skriv-2" name="answer" type="text" required maxlength="40" autocomplete="off" spellcheck="false" aria-describedby="romeo-julia-skriv-2-feedback"><button class="next" type="submit">Rätta</button></div><p id="romeo-julia-skriv-2-feedback" class="feedback" role="status"></p></form><form class="word-question"><label for="romeo-julia-skriv-3">I vilken stad möts Romeo och Julia?</label><div class="word-input"><input id="romeo-julia-skriv-3" name="answer" type="text" required maxlength="40" autocomplete="off" spellcheck="false" aria-describedby="romeo-julia-skriv-3-feedback"><button class="next" type="submit">Rätta</button></div><p id="romeo-julia-skriv-3-feedback" class="feedback" role="status"></p></form></section></div></details><details class="study-panel" id="don-quijote"><summary><span>Don Quijote</span><span class="quiz-thumbs" data-thumbs="don-quijote"></span></summary><div class="panel-body"><p class="topic-subtitle">Cervantes roman om riddardrömmar</p><p>Den spanske författaren Miguel de Cervantes gav ut Don Quijote i två delar, 1605 och 1615. Huvudpersonen har läst så många riddarberättelser att han bestämmer sig för att själv bli riddare. Han tar namnet Don Quijote och ger sig ut på äventyr med sin följeslagare Sancho Panza.</p><p>I den berömda väderkvarnsscenen tror Don Quijote att kvarnarna är jättar. Sancho försöker förklara vad de ser, men Don Quijote går ändå till anfall. Romanen är en parodi på riddarberättelser. Den efterliknar deras äventyr och gör dem komiska genom att låta riddarens föreställningar krocka med vardagen.</p><p>Sancho ser ofta situationen mer praktiskt än Don Quijote. Skillnaden mellan deras perspektiv väcker en fråga som går genom romanen. Hur formas det vi ser av vad vi redan tror eller hoppas på?</p><dl class="work-analysis"><div><dt>Teman</dt><dd>Dröm och verklighet, riddarideal och vänskap. Don Quijote tolkar världen genom sina riddarböcker, medan Sancho Panza ofta ser samma situation mer praktiskt.</dd></div><div><dt>Genre</dt><dd>Roman och parodi på riddarberättelser. Cervantes använder riddaräventyrets typiska drag för att göra dem komiska.</dd></div><div><dt>Budskap</dt><dd>Ett möjligt budskap är att berättelser formar hur vi ser världen. Don Quijotes fantasi ger honom mod, men den får honom också att se jättar där det finns väderkvarnar.</dd></div></dl><section class="quiz topic-quiz" data-quiz="don-quijote" id="don-quijote-quiz" aria-labelledby="don-quijote-quiz-title">
+</section><section class="quiz word-quiz" data-word-quiz="romeo-julia" aria-labelledby="romeo-julia-skriv-title"><h3 id="romeo-julia-skriv-title">Svara med ett ord</h3><p>Skriv svaret och välj Rätta. Små stavfel godkänns.</p><form class="word-question"><label for="romeo-julia-skriv-1">Vilken släkt tillhör Julia?</label><div class="word-input"><input id="romeo-julia-skriv-1" name="answer" type="text" required maxlength="40" autocomplete="off" spellcheck="false" aria-describedby="romeo-julia-skriv-1-feedback"><button class="next" type="submit">Rätta</button></div><p id="romeo-julia-skriv-1-feedback" class="feedback" role="status"></p></form><form class="word-question"><label for="romeo-julia-skriv-2">Vilken släkt tillhör Romeo?</label><div class="word-input"><input id="romeo-julia-skriv-2" name="answer" type="text" required maxlength="40" autocomplete="off" spellcheck="false" aria-describedby="romeo-julia-skriv-2-feedback"><button class="next" type="submit">Rätta</button></div><p id="romeo-julia-skriv-2-feedback" class="feedback" role="status"></p></form><form class="word-question"><label for="romeo-julia-skriv-3">I vilken stad möts Romeo och Julia?</label><div class="word-input"><input id="romeo-julia-skriv-3" name="answer" type="text" required maxlength="40" autocomplete="off" spellcheck="false" aria-describedby="romeo-julia-skriv-3-feedback"><button class="next" type="submit">Rätta</button></div><p id="romeo-julia-skriv-3-feedback" class="feedback" role="status"></p></form></section><section class="quiz plot-quiz" data-plot-quiz="romeo-julia" aria-labelledby="romeo-julia-plot-title">
+<h3 id="romeo-julia-plot-title">Beskriv handlingen</h3>
+<form>
+<label for="romeo-julia-plot-answer">Beskriv kortfattat handlingen i <em>Romeo och Julia</em> med egna ord.</label>
+<p id="romeo-julia-plot-guide">Skriv 2–4 meningar. Ta med hur berättelsen börjar, vad som händer sedan och hur den slutar eller ge ett exempel på en viktig händelse.</p>
+<textarea id="romeo-julia-plot-answer" name="summary" rows="5" maxlength="1500" required aria-describedby="romeo-julia-plot-guide romeo-julia-plot-feedback"></textarea>
+<button class="next" type="submit">Rätta mitt svar</button>
+<div class="plot-feedback" id="romeo-julia-plot-feedback" role="status"></div>
+</form>
+<details class="answer"><summary>Visa exempelsvar</summary><p>Romeo och Julia blir kära trots att deras familjer är fiender. De gifter sig i hemlighet. Julia tar en dryck som får henne att verka död. Romeo tror att hon verkligen har dött, och till slut dör båda.</p></details>
+</section></div></details><details class="study-panel" id="don-quijote"><summary><span>Don Quijote</span><span class="quiz-thumbs" data-thumbs="don-quijote"></span></summary><div class="panel-body"><p class="topic-subtitle">Cervantes roman om riddardrömmar</p><p>Den spanske författaren Miguel de Cervantes gav ut Don Quijote i två delar, 1605 och 1615. Huvudpersonen har läst så många riddarberättelser att han bestämmer sig för att själv bli riddare. Han tar namnet Don Quijote och ger sig ut på äventyr med sin följeslagare Sancho Panza.</p><p>I den berömda väderkvarnsscenen tror Don Quijote att kvarnarna är jättar. Sancho försöker förklara vad de ser, men Don Quijote går ändå till anfall. Romanen är en parodi på riddarberättelser. Den efterliknar deras äventyr och gör dem komiska genom att låta riddarens föreställningar krocka med vardagen.</p><p>Sancho ser ofta situationen mer praktiskt än Don Quijote. Skillnaden mellan deras perspektiv väcker en fråga som går genom romanen. Hur formas det vi ser av vad vi redan tror eller hoppas på?</p><dl class="work-analysis"><div><dt>Teman</dt><dd>Dröm och verklighet, riddarideal och vänskap. Don Quijote tolkar världen genom sina riddarböcker, medan Sancho Panza ofta ser samma situation mer praktiskt.</dd></div><div><dt>Genre</dt><dd>Roman och parodi på riddarberättelser. Cervantes använder riddaräventyrets typiska drag för att göra dem komiska.</dd></div><div><dt>Budskap</dt><dd>Ett möjligt budskap är att berättelser formar hur vi ser världen. Don Quijotes fantasi ger honom mod, men den får honom också att se jättar där det finns väderkvarnar.</dd></div></dl><section class="quiz topic-quiz" data-quiz="don-quijote" id="don-quijote-quiz" aria-labelledby="don-quijote-quiz-title">
 <h2 id="don-quijote-quiz-title">Quiz – Don Quijote</h2>
 <div class="status"><span data-part="count"></span><span data-part="score"></span></div>
 <progress data-part="progress" aria-label="Antal besvarade frågor" max="10" value="0"></progress>
@@ -100,7 +122,17 @@ body>header{background:#302019 linear-gradient(90deg,#21140fed 0%,#21140faa 48%,
 <p data-part="feedback" class="feedback" role="status"></p>
 <button class="next" data-part="next" hidden>Nästa fråga</button>
 <noscript>Aktivera JavaScript för att göra quizet.</noscript>
-</section><section class="quiz word-quiz" data-word-quiz="don-quijote" aria-labelledby="don-quijote-skriv-title"><h3 id="don-quijote-skriv-title">Svara med ett ord</h3><p>Skriv svaret och välj Rätta. Små stavfel godkänns.</p><form class="word-question"><label for="don-quijote-skriv-1">Vad heter Don Quijotes följeslagare i förnamn?</label><div class="word-input"><input id="don-quijote-skriv-1" name="answer" type="text" required maxlength="40" autocomplete="off" spellcheck="false" aria-describedby="don-quijote-skriv-1-feedback"><button class="next" type="submit">Rätta</button></div><p id="don-quijote-skriv-1-feedback" class="feedback" role="status"></p></form><form class="word-question"><label for="don-quijote-skriv-2">Vad tror Don Quijote att väderkvarnarna är?</label><div class="word-input"><input id="don-quijote-skriv-2" name="answer" type="text" required maxlength="40" autocomplete="off" spellcheck="false" aria-describedby="don-quijote-skriv-2-feedback"><button class="next" type="submit">Rätta</button></div><p id="don-quijote-skriv-2-feedback" class="feedback" role="status"></p></form><form class="word-question"><label for="don-quijote-skriv-3">Vad heter författaren till Don Quijote i efternamn?</label><div class="word-input"><input id="don-quijote-skriv-3" name="answer" type="text" required maxlength="40" autocomplete="off" spellcheck="false" aria-describedby="don-quijote-skriv-3-feedback"><button class="next" type="submit">Rätta</button></div><p id="don-quijote-skriv-3-feedback" class="feedback" role="status"></p></form></section></div></details><details class="study-panel" id="hercules"><summary><span>Hercules</span><span class="quiz-thumbs" data-thumbs="hercules"></span></summary><div class="panel-body"><p class="topic-subtitle">Stiernhielms dikt om hur man ska leva</p><p>Georg Stiernhielms Hercules trycktes första gången 1658. Dikten hämtar sin huvudperson från antikens berättelser om den unge Hercules. Han ställs inför ett val mellan två sätt att leva.</p><p>Fru Lusta lockar med nöjen och ett bekvämt liv. Fru Dygd talar för arbete, självdisciplin och ansvar. De är personifikationer, vilket betyder att egenskaper eller idéer gestaltas som personer.</p><p>Stiernhielm använder en berättelse från antiken för att diskutera vad som gör ett liv gott och hedervärt. Dikten är också ett exempel på hans ambition att skriva framstående litteratur på svenska.</p><dl class="work-analysis"><div><dt>Teman</dt><dd>Livsval, frestelser och ansvar. Fru Lusta lockar med nöjen och bekvämlighet, medan Fru Dygd förespråkar arbete och självdisciplin.</dd></div><div><dt>Genre</dt><dd>Sedelärande dikt med allegoriska drag. Fru Lusta och Fru Dygd gestaltar två olika sätt att leva.</dd></div><div><dt>Budskap</dt><dd>Dikten framställer plikt och ansvar som ett mer hedervärt livsval än att låta nöjen och bekvämlighet styra.</dd></div></dl><section class="quiz topic-quiz" data-quiz="hercules" id="hercules-quiz" aria-labelledby="hercules-quiz-title">
+</section><section class="quiz word-quiz" data-word-quiz="don-quijote" aria-labelledby="don-quijote-skriv-title"><h3 id="don-quijote-skriv-title">Svara med ett ord</h3><p>Skriv svaret och välj Rätta. Små stavfel godkänns.</p><form class="word-question"><label for="don-quijote-skriv-1">Vad heter Don Quijotes följeslagare i förnamn?</label><div class="word-input"><input id="don-quijote-skriv-1" name="answer" type="text" required maxlength="40" autocomplete="off" spellcheck="false" aria-describedby="don-quijote-skriv-1-feedback"><button class="next" type="submit">Rätta</button></div><p id="don-quijote-skriv-1-feedback" class="feedback" role="status"></p></form><form class="word-question"><label for="don-quijote-skriv-2">Vad tror Don Quijote att väderkvarnarna är?</label><div class="word-input"><input id="don-quijote-skriv-2" name="answer" type="text" required maxlength="40" autocomplete="off" spellcheck="false" aria-describedby="don-quijote-skriv-2-feedback"><button class="next" type="submit">Rätta</button></div><p id="don-quijote-skriv-2-feedback" class="feedback" role="status"></p></form><form class="word-question"><label for="don-quijote-skriv-3">Vad heter författaren till Don Quijote i efternamn?</label><div class="word-input"><input id="don-quijote-skriv-3" name="answer" type="text" required maxlength="40" autocomplete="off" spellcheck="false" aria-describedby="don-quijote-skriv-3-feedback"><button class="next" type="submit">Rätta</button></div><p id="don-quijote-skriv-3-feedback" class="feedback" role="status"></p></form></section><section class="quiz plot-quiz" data-plot-quiz="don-quijote" aria-labelledby="don-quijote-plot-title">
+<h3 id="don-quijote-plot-title">Beskriv handlingen</h3>
+<form>
+<label for="don-quijote-plot-answer">Beskriv kortfattat handlingen i <em>Don Quijote</em> med egna ord.</label>
+<p id="don-quijote-plot-guide">Skriv 2–4 meningar. Ta med hur berättelsen börjar, vad som händer sedan och hur den slutar eller ge ett exempel på en viktig händelse.</p>
+<textarea id="don-quijote-plot-answer" name="summary" rows="5" maxlength="1500" required aria-describedby="don-quijote-plot-guide don-quijote-plot-feedback"></textarea>
+<button class="next" type="submit">Rätta mitt svar</button>
+<div class="plot-feedback" id="don-quijote-plot-feedback" role="status"></div>
+</form>
+<details class="answer"><summary>Visa exempelsvar</summary><p>Don Quijote läser riddarberättelser och bestämmer sig för att själv bli riddare. Han ger sig ut på äventyr med Sancho Panza. När han tror att väderkvarnar är jättar anfaller han dem.</p></details>
+</section></div></details><details class="study-panel" id="hercules"><summary><span>Hercules</span><span class="quiz-thumbs" data-thumbs="hercules"></span></summary><div class="panel-body"><p class="topic-subtitle">Stiernhielms dikt om hur man ska leva</p><p>Georg Stiernhielms Hercules trycktes första gången 1658. Dikten hämtar sin huvudperson från antikens berättelser om den unge Hercules. Han ställs inför ett val mellan två sätt att leva.</p><p>Fru Lusta lockar med nöjen och ett bekvämt liv. Fru Dygd talar för arbete, självdisciplin och ansvar. De är personifikationer, vilket betyder att egenskaper eller idéer gestaltas som personer.</p><p>Stiernhielm använder en berättelse från antiken för att diskutera vad som gör ett liv gott och hedervärt. Dikten är också ett exempel på hans ambition att skriva framstående litteratur på svenska.</p><dl class="work-analysis"><div><dt>Teman</dt><dd>Livsval, frestelser och ansvar. Fru Lusta lockar med nöjen och bekvämlighet, medan Fru Dygd förespråkar arbete och självdisciplin.</dd></div><div><dt>Genre</dt><dd>Sedelärande dikt med allegoriska drag. Fru Lusta och Fru Dygd gestaltar två olika sätt att leva.</dd></div><div><dt>Budskap</dt><dd>Dikten framställer plikt och ansvar som ett mer hedervärt livsval än att låta nöjen och bekvämlighet styra.</dd></div></dl><section class="quiz topic-quiz" data-quiz="hercules" id="hercules-quiz" aria-labelledby="hercules-quiz-title">
 <h2 id="hercules-quiz-title">Quiz – Hercules</h2>
 <div class="status"><span data-part="count"></span><span data-part="score"></span></div>
 <progress data-part="progress" aria-label="Antal besvarade frågor" max="10" value="0"></progress>
@@ -747,6 +779,107 @@ for (const section of document.querySelectorAll("[data-word-quiz]")) {
     });
     field.addEventListener("input", () => { feedback.textContent = ""; });
   });
+}
+
+const plotCriteria = {
+  "hamlet": [
+    [
+      "Kungens död och vem som pekas ut",
+      [
+        "claudius|farbrodern|farbror",
+        "m[eö]rd|d[oö]d|gift"
+      ]
+    ],
+    [
+      "Vålnaden och Hamlets uppgift",
+      [
+        "v[aå]lnad|sp[oö]k|ande",
+        "h[aä]mn|h[eä]md"
+      ]
+    ],
+    [
+      "Hur berättelsen slutar",
+      [
+        "hamlet",
+        "claudius|flera|b[aå]da|duell|f[aä]kt",
+        "d[oö]r|d[oö]d|d[oö]das|m[oö]rdas"
+      ]
+    ]
+  ],
+  "romeo-julia": [
+    [
+      "Kärleken och konflikten mellan familjerna",
+      [
+        "k[aä]r|f[oö]r[aä]lsk|[aä]lskar",
+        "fejd|fiend|osams|ov[aä]n|sl[aä]kt.*strid|familj.*br[aå]k"
+      ]
+    ],
+    [
+      "Varför Romeo tror att Julia är död",
+      [
+        "julia",
+        "dryck|s[oö]mnmedel|l[aå]tsas|sken|verka.{0,18}d[oö]d|meddelande",
+        "d[oö]d|d[oö]tt"
+      ]
+    ],
+    [
+      "Hur det slutar för de två",
+      [
+        "b[aå]da.{0,24}(d[oö]r|d[oö]d|liv|sj[aä]lvmord)|(d[oö]r|d[oö]d).{0,14}b[aå]da|romeo.{0,45}(tar sitt liv|sj[aä]lvmord|d[oö]r).{0,90}julia.{0,36}(tar sitt liv|sj[aä]lvmord|d[oö]r)"
+      ]
+    ]
+  ],
+  "don-quijote": [
+    [
+      "Varför han vill bli riddare",
+      [
+        "l[aä]s|b[oö]cker|ber[aä]ttels|roman",
+        "riddar"
+      ]
+    ],
+    [
+      "Vem som följer med på äventyren",
+      [
+        "sancho|sanco|panza"
+      ]
+    ],
+    [
+      "Vad som händer med väderkvarnarna",
+      [
+        "v[aä]derkvarn|kvarnar",
+        "j[aä]tt|monster",
+        "tror|trodde|misstar|misstog|tar|tog|anfaller|angriper"
+      ]
+    ]
+  ]
+};
+for (const section of document.querySelectorAll("[data-plot-quiz]")) {
+  const criteria = plotCriteria[section.dataset.plotQuiz].map(([label, clues]) => [
+    label, clues.map(clue => new RegExp(clue, "iu"))
+  ]);
+  const form = section.querySelector("form");
+  const field = form.elements.summary;
+  const feedback = section.querySelector(".plot-feedback");
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    feedback.replaceChildren();
+    const answer = field.value.trim().normalize("NFC").replace(/\s+/g, " ");
+    if (answer.split(" ").length < 8) {
+      feedback.textContent = "Skriv minst två korta meningar om vad som händer.";
+      return;
+    }
+    const intro = document.createElement("p");
+    intro.textContent = "Automatisk återkoppling utifrån ledord. Jämför gärna din formulering med exempelsvaret.";
+    const list = document.createElement("ul");
+    for (const [label, clues] of criteria) {
+      const row = document.createElement("li");
+      const detected = clues.every(clue => clue.test(answer));
+      row.textContent = (detected ? "Ledord hittades: " : "Kontrollera att du har med: ") + label + ".";
+      list.append(row);
+    }
+    feedback.append(intro, list);
+  });
+  field.addEventListener("input", () => feedback.replaceChildren());
 }
 </script>
 </html>
